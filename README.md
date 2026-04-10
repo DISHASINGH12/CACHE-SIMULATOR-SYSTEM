@@ -1,6 +1,6 @@
 # 📦 Cache Memory Simulator with Dynamic Replacement Policy Switching
 
-## 📌 Overview
+## Overview
 
 This project is a web-based simulator that demonstrates the working of cache memory and compares different cache replacement policies.
 
@@ -13,13 +13,13 @@ It also introduces a **dynamic switching mechanism** that changes the replacemen
 
 ---
 
-## 🎯 Objective
+# Objective
 
 To simulate cache memory behavior and analyze the performance of different replacement policies by dynamically switching between them using a rule-based approach.
 
 ---
 
-## ⚙️ Features
+## Features
 
 * Single-level cache simulation
 * FIFO replacement policy
@@ -32,7 +32,7 @@ To simulate cache memory behavior and analyze the performance of different repla
 
 ---
 
-## 🧠 How It Works
+## How It Works
 
 1. User inputs:
 
@@ -54,7 +54,7 @@ To simulate cache memory behavior and analyze the performance of different repla
 
 ---
 
-## 🔄 Dynamic Switching Rule
+##  Dynamic Switching Rule
 
 ```
 If Hit Rate < 60% → Switch Policy (FIFO ↔ LRU)
@@ -62,7 +62,7 @@ If Hit Rate < 60% → Switch Policy (FIFO ↔ LRU)
 
 ---
 
-## 📊 Metrics Displayed
+## Metrics Displayed
 
 * Total Accesses
 * Hits
@@ -73,7 +73,7 @@ If Hit Rate < 60% → Switch Policy (FIFO ↔ LRU)
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * HTML
 * CSS
@@ -82,9 +82,9 @@ If Hit Rate < 60% → Switch Policy (FIFO ↔ LRU)
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
-### 🔹 Option 1: HTML Version
+### Option 1: HTML Version
 
 1. Open project folder
 2. Double click `index.html`
@@ -92,7 +92,7 @@ If Hit Rate < 60% → Switch Policy (FIFO ↔ LRU)
 
 ---
 
-### 🔹 Option 2: React Version
+### Option 2: React Version
 
 ```bash
 npm install
@@ -107,7 +107,7 @@ http://localhost:5173
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 cacheSimulator/
@@ -120,7 +120,7 @@ cacheSimulator/
 
 ---
 
-## 👥 Team Members
+## Team Members
 
 * Disha Singh
 * Raghav Jee Ojha
@@ -128,19 +128,19 @@ cacheSimulator/
 
 ---
 
-## 📽️ Demo Video
+## Demo Video
 
-👉 *(Add your Google Drive link here)*
-
----
-
-## 🔗 GitHub Repository
-
-👉 *(Repo link here)*
+*(Add your Google Drive link here)*
 
 ---
 
-## 🔮 Future Scope
+## GitHub Repository
+
+*(Repo link here)*
+
+---
+
+## Future Scope
 
 * Multi-level cache simulation
 * Additional policies (LFU, Random)
@@ -150,7 +150,7 @@ cacheSimulator/
 
 ---
 
-## 📚 Concepts Used
+## Concepts Used
 
 * Cache Memory
 * Memory Hierarchy
